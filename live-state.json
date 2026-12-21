@@ -1,0 +1,75 @@
+{
+  "schema": "verifiedwasm-live-state-v1",
+  "repository": "MuncleUscles/verified-wasm",
+  "updated_at": "2026-12-21T21:35:46Z",
+  "total_bricks": 180,
+  "proved_count": 4,
+  "proved_day0_count": 4,
+  "proved_swarm_count": 0,
+  "refuted_count": 0,
+  "open_stubs": 164,
+  "stage4_ratchets": 12,
+  "l3_open_ratchets": 16,
+  "pct_proved": "2.2",
+  "day0_proved_brick_ids": [
+    "s1-leb128-u32",
+    "s2-fuel-meter",
+    "s2-mem-ea-guard",
+    "s3-x86-reg-modrm"
+  ],
+  "swarm_proved_brick_ids": [],
+  "refuted_brick_ids": [],
+  "in_flight_by_brick": {
+    "s1-cursor-bounds": [
+      7
+    ]
+  },
+  "stage_counts": {
+    "1": {
+      "total": 37,
+      "proved": 1,
+      "ratchets": 0,
+      "stubs": 36,
+      "refuted": 0,
+      "pct_proved": 2.7
+    },
+    "2": {
+      "total": 56,
+      "proved": 2,
+      "ratchets": 0,
+      "stubs": 54,
+      "refuted": 0,
+      "pct_proved": 3.6
+    },
+    "3": {
+      "total": 55,
+      "proved": 1,
+      "ratchets": 0,
+      "stubs": 54,
+      "refuted": 0,
+      "pct_proved": 1.8
+    },
+    "4": {
+      "total": 32,
+      "proved": 0,
+      "ratchets": 12,
+      "stubs": 20,
+      "refuted": 0,
+      "pct_proved": 0.0
+    }
+  },
+  "ratchet_standings": {
+    "wasm-core20-x86-64-universal-9w-v2": 34514,
+    "verified-wasm-stage1-validator-x86": 3473,
+    "verified-wasm-stage3-core-jit-x86": 27972,
+    "verified-wasm-lemmas": 4,
+    "verified-wasm-def-extensions": 0,
+    "verified-wasm-bricks-180": 4
+  },
+  "swarm_activity": {
+    "accepted_count": 0,
+    "rejected_on_merit_count": 1,
+    "unique_contributor_wallets": 0,
+    "recent_accepted": []
+  }
+}
